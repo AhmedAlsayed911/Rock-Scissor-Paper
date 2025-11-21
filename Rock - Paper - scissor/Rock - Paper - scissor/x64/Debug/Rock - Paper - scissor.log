@@ -1,0 +1,13 @@
+﻿  Rock - Paper - scissor.cpp
+D:\C++\Problems\Rock - Paper - scissor\Rock - Paper - scissor\Rock - Paper - scissor.cpp(36,11): warning C4566: character represented by universal-character-name '\u270B' cannot be represented in the current code page (1252)
+D:\C++\Problems\Rock - Paper - scissor\Rock - Paper - scissor\Rock - Paper - scissor.cpp(37,11): warning C4566: character represented by universal-character-name '\U0001FAA8' cannot be represented in the current code page (1252)
+D:\C++\Problems\Rock - Paper - scissor\Rock - Paper - scissor\Rock - Paper - scissor.cpp(38,11): warning C4566: character represented by universal-character-name '\u2702' cannot be represented in the current code page (1252)
+D:\C++\Problems\Rock - Paper - scissor\Rock - Paper - scissor\Rock - Paper - scissor.cpp(38,11): warning C4566: character represented by universal-character-name '\uFE0F' cannot be represented in the current code page (1252)
+D:\C++\Problems\Rock - Paper - scissor\Rock - Paper - scissor\Rock - Paper - scissor.cpp(39,11): warning C4566: character represented by universal-character-name '\U0001F4C4' cannot be represented in the current code page (1252)
+D:\C++\Problems\Rock - Paper - scissor\Rock - Paper - scissor\Rock - Paper - scissor.cpp(40,11): warning C4566: character represented by universal-character-name '\U0001F449' cannot be represented in the current code page (1252)
+D:\C++\Problems\Rock - Paper - scissor\Rock - Paper - scissor\Rock - Paper - scissor.cpp(119,11): warning C4566: character represented by universal-character-name '\U0001F3C6' cannot be represented in the current code page (1252)
+D:\C++\Problems\Rock - Paper - scissor\Rock - Paper - scissor\Rock - Paper - scissor.cpp(121,11): warning C4566: character represented by universal-character-name '\U0001F4BB' cannot be represented in the current code page (1252)
+D:\C++\Problems\Rock - Paper - scissor\Rock - Paper - scissor\Rock - Paper - scissor.cpp(123,11): warning C4566: character represented by universal-character-name '\U0001F91D' cannot be represented in the current code page (1252)
+D:\C++\Problems\Rock - Paper - scissor\Rock - Paper - scissor\Rock - Paper - scissor.cpp(55,1): warning C4715: 'AskingForUserChoice': not all control paths return a value
+D:\C++\Problems\Rock - Paper - scissor\Rock - Paper - scissor\Rock - Paper - scissor.cpp(71,1): warning C4715: 'AskingComputerChoice': not all control paths return a value
+  Rock - Paper - scissor.vcxproj -> D:\C++\Problems\Rock - Paper - scissor\x64\Debug\Rock - Paper - scissor.exe
